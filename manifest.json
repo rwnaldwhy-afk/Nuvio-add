@@ -1,0 +1,14 @@
+{
+  "id": "org.abdulrahman.gbu.poster",
+  "version": "1.0.0",
+  "name": "GBU Custom Poster",
+  "resources": ["catalog"],
+  "types": ["movie"],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "gbu-custom-catalog",
+      "name": "The Good, the Bad and the Ugly"
+    }
+  ]
+}
