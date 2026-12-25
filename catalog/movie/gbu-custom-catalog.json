@@ -4,7 +4,14 @@
       "id": "tt0068646",
       "type": "movie",
       "name": "The Godfather",
-      "poster": "https://rwnaldwhy-afk.github.io/Nuvio-add/e631d4de7bb67f74211d119313703c7d.jpg",
+      "poster": "https://rwnaldwhy-afk.github.io/Nuvio-add/GODFATHER_POSTER.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0273777",
+      "type": "movie",
+      "name": "The Odyssey",
+      "poster": "https://i.pinimg.com/736x/30/fb/81/30fb81e55578f9d7312cbed6c9cf7bcd.jpg",
       "posterShape": "poster"
     }
   ]
