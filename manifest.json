@@ -1,7 +1,7 @@
 {
   "id": "org.abdulrahman.gbu.poster",
   "version": "1.0.0",
-  "name": "GBU Custom Poster",
+  "name": "My Poster",
   "resources": ["catalog"],
   "types": ["movie"],
   "catalogs": [
