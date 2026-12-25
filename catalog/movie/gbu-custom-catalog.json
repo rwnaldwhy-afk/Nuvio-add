@@ -1,10 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt0060196",
+      "id": "tt0068646",
       "type": "movie",
-      "name": "The Good, the Bad and the Ugly",
-      "poster": "https://i.ibb.co/DD12gqN3/482f282eb59aa6f5371c9bb1338c6405.jpg"
+      "name": "The Godfather",
+      "poster": "https://rwnaldwhy-afk.github.io/Nuvio-add/e631d4de7bb67f74211d119313703c7d.jpg",
+      "posterShape": "poster"
     }
   ]
 }
